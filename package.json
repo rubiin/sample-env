@@ -49,17 +49,17 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@rubiin/tsconfig": "^2.2.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/yargs": "^17.0.35",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "tsdown": "^0.23.8",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "tsdown": "^0.23.10",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   }
 }
